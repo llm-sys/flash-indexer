@@ -13,7 +13,7 @@
 
 ## Citation
 
-If you find this work useful, please cite:
+**[DoSA: Dots Sparse Attention](https://arxiv.org/abs/2610.13990)**
 
 ```bibtex
 @misc{meng2026dosa,
@@ -24,5 +24,17 @@ If you find this work useful, please cite:
   archivePrefix = {arXiv},
   primaryClass = {cs.LG},
   url = {https://arxiv.org/abs/2610.13990}
+}
+```
+
+**[DoSA++: One Query, One Scan for Sparse Attention](https://www.alphaxiv.org/abs/2612.dosa-plus-plus-sparse-attention)**
+
+```bibtex
+@misc{2612.dosa-plus-plus-sparse-attention,
+  title = {{DoSA++}: One Query, One Scan for Sparse Attention},
+  author = {Taosong Fang and Zhixin Pan and Fanxu Meng},
+  year = {2026},
+  publisher = {alphaXiv},
+  url = {https://www.alphaxiv.org/abs/2612.dosa-plus-plus-sparse-attention},
 }
 ```
