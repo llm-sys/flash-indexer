@@ -2,9 +2,14 @@
 
 [Read the paper (PDF)](dosa_report.pdf)
 
-## Code
+## Implementations
 
-The code is available at [llm-sys/dosa-sglang](https://github.com/llm-sys/dosa-sglang).
+- [DoSA for SGLang](https://github.com/llm-sys/dosa-sglang) · [Benchmarks](https://github.com/llm-sys/dosa-sglang/blob/dosa-main/benchmark/dosa/README.md)
+- [DoSA for vLLM](https://github.com/llm-sys/dosa-vllm/tree/dosa-main) · [Usage](https://github.com/llm-sys/dosa-vllm/blob/dosa-main/docs/features/dosa.md)
+
+## DoSA++
+
+[DoSA++: One Query, One Scan for Sparse Attention](https://github.com/llm-sys/dosapp-artifact) uses query folding and shared reranking. The artifact includes the implementation and benchmarks for latency, retrieval fidelity and downstream tasks.
 
 ## Citation
 
