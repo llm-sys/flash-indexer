@@ -1,6 +1,6 @@
 # DoSA: Dots Sparse Attention
 
-[Read the paper (PDF)](dosa_report.pdf)
+[DoSA (PDF)](dosa_report.pdf) · [DoSA++ (PDF)](dosapp_report.pdf)
 
 ## Implementations
 
@@ -9,7 +9,7 @@
 
 ## DoSA++
 
-[DoSA++: One Query, One Scan for Sparse Attention](https://github.com/llm-sys/dosapp-artifact) uses query folding and shared reranking. The artifact includes the implementation and benchmarks for latency, retrieval fidelity and downstream tasks.
+[DoSA++: One Query, One Scan for Sparse Attention](dosapp_report.pdf) uses query folding and shared reranking. The [artifact](https://github.com/llm-sys/dosapp-artifact) includes the implementation and benchmarks for latency, retrieval fidelity and downstream tasks.
 
 ## Citation
 
