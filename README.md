@@ -4,8 +4,8 @@
 
 ## Implementations
 
-- [DoSA for SGLang](https://github.com/llm-sys/dosa-sglang) · [Benchmarks](https://github.com/llm-sys/dosa-sglang/blob/dosa-main/benchmark/dosa/README.md)
-- [DoSA for vLLM](https://github.com/llm-sys/dosa-vllm/tree/dosa-main) · [Usage](https://github.com/llm-sys/dosa-vllm/blob/dosa-main/docs/features/dosa.md)
+- **DoSA for SGLang** · [Repository](https://github.com/llm-sys/dosa-sglang) · [PR #44439](https://github.com/sgl-project/sglang/pull/44439)
+- **DoSA for vLLM** · [Repository](https://github.com/llm-sys/dosa-vllm/tree/dosa-main) · [PR #63381](https://github.com/vllm-project/vllm/pull/63381)
 
 ## DoSA++
 
